@@ -6,11 +6,11 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://mabuifind.com"),
   title: "Mabui Receipt Organizer | Gmail Receipt Organizer",
-  description: "Automatically organize Gmail receipt and invoice attachments into Google Drive.",
+  description: "Save Gmail receipt and invoice attachments into organized Google Drive folders.",
   icons: { icon: "/favicon.svg" },
   openGraph: {
     title: "Mabui Receipt Organizer",
-    description: "Automatically organize Gmail receipt and invoice attachments into Google Drive.",
+    description: "Save Gmail receipt and invoice attachments into organized Google Drive folders.",
     url: "/",
     siteName: "Mabui Receipt Organizer",
     images: [{ url: "/og-image.svg", width: 1200, height: 630 }],

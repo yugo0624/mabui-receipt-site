@@ -1,17 +1,16 @@
 import { Icon } from "@/components/Icons";
 
 const features = [
-  { icon: "search" as const, title: "Find Receipt Emails", text: "Search Gmail for receipt and invoice emails." },
+  { icon: "gmail" as const, title: "Save from Gmail", text: "Open a receipt or invoice email and save its attachments with one click." },
   { icon: "file" as const, title: "Save Attachments", text: "Save supported PDF, PNG, JPG, and JPEG attachments directly to Google Drive." },
   { icon: "folder" as const, title: "Automatic Organization", text: "Organize saved files into Year / Month folders." },
-  { icon: "calendar" as const, title: "Manual & Weekly Scans", text: "Run a scan manually or enable weekly automatic scans." },
+  { icon: "search" as const, title: "Current Message Only", text: "Access only the Gmail message you open and choose to process." },
   { icon: "copy" as const, title: "Duplicate Prevention", text: "Avoid saving the same attachment multiple times." },
 ];
 
 const permissions = [
-  { icon: "gmail" as const, title: "Gmail Read-only", text: "Used only to find receipt and invoice emails and read supported attachments.", note: "Mabui Receipt Organizer does not send, delete, edit, archive, or mark your emails as read." },
+  { icon: "gmail" as const, title: "Current Gmail Message", text: "Temporary access is used only after you press Save attachments in an open Gmail message.", note: "Mabui Receipt Organizer does not search your inbox or run background Gmail scans." },
   { icon: "drive" as const, title: "Google Drive File Access", text: "Used to create and manage the files and folders used by Mabui Receipt Organizer.", note: "The application is not designed to freely browse or modify unrelated files in your Google Drive." },
-  { icon: "clock" as const, title: "Apps Script Trigger Permission", text: "Used to perform weekly automatic scans when you are not actively using the application.", note: "You can stop scheduled scans or revoke access at any time." },
 ];
 
 export default function Home() {
@@ -23,9 +22,9 @@ export default function Home() {
         <div className="container hero-content">
           <div className="eyebrow"><span className="eyebrow-dot" /> Free Beta by Mabui Find</div>
           <h1>Mabui Receipt<br /><span>Organizer</span></h1>
-          <p className="hero-lead">Organize your Gmail receipts into Google Drive automatically.</p>
-          <p className="hero-copy">A simple tool that finds receipt and invoice attachments in Gmail and organizes them into your Google Drive.</p>
-          <a className="primary-button" href="https://script.google.com/macros/s/AKfycbxeAminTL78ShCX96Tr2nu3qv5TO-f557RzW_NWe4tUcgi5ps_tWE3S58_t8dPmTddEkw/exec">Open Receipt Organizer <span aria-hidden="true">→</span></a>
+          <p className="hero-lead">Save Gmail receipt attachments to organized Google Drive folders.</p>
+          <p className="hero-copy">A privacy-focused Gmail add-on that processes only the message you open and choose to save.</p>
+          <a className="primary-button" href="#how-it-works">See How It Works <span aria-hidden="true">↓</span></a>
           <p className="hero-note">Your files stay in your Google account.</p>
         </div>
       </section>
@@ -44,13 +43,13 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section how-section" aria-labelledby="how-heading">
+      <section className="section how-section" id="how-it-works" aria-labelledby="how-heading">
         <div className="container">
           <div className="section-heading centered"><p className="kicker">How it works</p><h2 id="how-heading">From inbox to organized<br /><span>in three simple steps.</span></h2></div>
           <ol className="steps">
-            <li><span className="step-number">01</span><h3>Connect Google</h3><p>Allow the required Google permissions.</p></li>
-            <li><span className="step-number">02</span><h3>Scan Gmail</h3><p>Run a manual scan or enable weekly automatic scanning.</p></li>
-            <li><span className="step-number">03</span><h3>Organize Receipts</h3><p>Supported attachments are saved into organized folders in your Google Drive.</p></li>
+            <li><span className="step-number">01</span><h3>Open an Email</h3><p>Open a Gmail message containing a receipt or invoice attachment.</p></li>
+            <li><span className="step-number">02</span><h3>Choose Save</h3><p>Open the add-on and press Save attachments. Only that message is accessed.</p></li>
+            <li><span className="step-number">03</span><h3>Find It in Drive</h3><p>Supported attachments are saved into Year / Month folders in your Google Drive.</p></li>
           </ol>
         </div>
       </section>
@@ -60,7 +59,7 @@ export default function Home() {
           <div className="permissions-intro">
             <p className="kicker light">Google permissions</p>
             <h2 id="permissions-heading">Clear access.<br />Clear purpose.</h2>
-            <p>We request only the Google permissions needed to find and organize your receipts.</p>
+            <p>We request only the Google permissions needed to save the message you choose and organize its attachments.</p>
             <a href="/privacy-policy">Read our Privacy Policy <span aria-hidden="true">→</span></a>
           </div>
           <div className="permission-list">
@@ -88,7 +87,7 @@ export default function Home() {
       <section className="section beta-section">
         <div className="container beta-card">
           <div><p className="kicker">Free Beta</p><h2>Simple receipt organization,<br />available to try.</h2><p>Mabui Receipt Organizer is currently provided as a free beta service. Features may change and occasional errors or interruptions may occur.</p></div>
-          <a className="secondary-button" href="https://script.google.com/macros/s/AKfycbxeAminTL78ShCX96Tr2nu3qv5TO-f557RzW_NWe4tUcgi5ps_tWE3S58_t8dPmTddEkw/exec">Open Receipt Organizer <span aria-hidden="true">→</span></a>
+          <a className="secondary-button" href="mailto:yugo.k@mabuifind.com?subject=Mabui%20Receipt%20Organizer%20Beta">Request Beta Access <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
